@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mohamed & Menna — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#7d0715;--red2:#a20d1d;--wine:#56030d;--ivory:#f8f3e9;--cream:#fffaf0;--ink:#2b1717}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#12090a;color:var(--ivory);font-family:"Cormorant Garamond",serif}
+.page{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.page::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#0008,#0008),url("couple.jpg");background-size:cover;background-position:center;filter:grayscale(1);transform:scale(1.01)}
+.page::after{content:"";position:absolute;inset:18px;border:1px solid #fff4;pointer-events:none}
+.hero-inner{position:relative;z-index:2;width:min(900px,92vw);min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:42px 16px}
+.save{font-family:"Playfair Display",serif;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:clamp(36px,8vw,72px);line-height:.95;text-align:center;margin:0 0 52px;color:#fff; text-shadow:0 2px 14px #0008}
+.save span{display:block;font-size:.43em;letter-spacing:.28em;margin:10px 0}
+.envelope{width:min(620px,88vw);aspect-ratio:1.62;position:relative;cursor:pointer;filter:drop-shadow(0 24px 35px #0009);perspective:900px}
+.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#9d0c1d,#62030d 75%);border-radius:2px;overflow:hidden}
+.env-back:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#fff1,transparent 35%,#0003 80%);pointer-events:none}
+.left-fold,.right-fold{position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:2}.left-fold{left:0;border-width:0 0 100% 50%;border-color:transparent transparent #6a0711 transparent}.right-fold{right:0;border-width:0 50% 100% 0;border-color:transparent #6a0711 transparent transparent}
+.bottom-fold{position:absolute;left:0;right:0;bottom:0;height:72%;clip-path:polygon(0 100%,50% 20%,100% 100%);background:linear-gradient(#8b0a18,#5e030b);z-index:3;opacity:.96}
+.flap{position:absolute;z-index:5;left:0;right:0;top:0;height:62%;background:linear-gradient(180deg,#b31629,#8a0917);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform 1s cubic-bezier(.2,.8,.2,1);backface-visibility:hidden;box-shadow:0 10px 20px #0004}
+.letter{position:absolute;z-index:4;left:8%;right:8%;bottom:8%;height:70%;background:var(--cream);color:var(--red);display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Great Vibes",cursive;font-size:clamp(34px,7vw,70px);padding:20px;box-shadow:0 8px 25px #0004;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.seal{position:absolute;z-index:8;left:50%;top:52%;transform:translate(-50%,-50%);width:88px;height:88px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b95d50,#6d130f 72%);border:4px solid #4b0909;box-shadow:0 3px 0 #d39b76aa,0 7px 15px #0008;display:flex;align-items:center;justify-content:center;transition:.6s}
+.seal::before{content:"❀";font-family:"Cormorant Garamond",serif;color:#ead2bd;font-size:48px;line-height:1}
+.envelope.open .flap{transform:rotateX(180deg)}.envelope.open .letter{transform:translateY(-34%)}.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.35)}
+.tap{margin-top:28px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#fff9;animation:pulse 2s infinite}.envelope.open + .tap{opacity:0}
+@keyframes pulse{50%{opacity:.45}}
+.section{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;padding:70px 20px;background:var(--cream);color:var(--ink)}
+.section::before{content:"";position:absolute;inset:14px;border:1px solid #8f665455;pointer-events:none}.section-inner{width:min(850px,92vw);text-align:center;position:relative;z-index:1}
+.calendar{font-size:58px;margin-bottom:12px}.date{font-family:"Playfair Display",serif;font-size:clamp(42px,7vw,70px);letter-spacing:.06em;margin:0 0 25px;color:var(--red)}
+.time{font-family:"Cormorant Garamond",serif;font-size:clamp(25px,4vw,35px);margin:8px 0}.label{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#8a6a60;margin-top:30px}.venue{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,48px);letter-spacing:.08em;color:var(--red);margin:8px 0 10px}.location{font-size:22px;margin-bottom:22px}.map{display:inline-block;text-decoration:none;color:var(--cream);background:var(--red);padding:13px 28px;border-radius:999px;font-family:"Playfair Display",serif;letter-spacing:.08em}
+.photo-section{background:#1a0c0d;color:var(--ivory)}.photo-section::before{border-color:#fff3}.photo{width:min(610px,90vw);max-height:70svh;object-fit:cover;border:7px solid #f8f3e91a;box-shadow:0 18px 50px #0009;margin-top:28px}.quote{font-family:"Great Vibes",cursive;font-size:clamp(34px,6vw,58px);line-height:1.15;margin:10px 0;color:#f3e1d3}.quote2{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,4vw,34px);font-style:italic;margin:8px 0;color:#fff9}
+.story{background:var(--cream);color:var(--ink)}.story p{max-width:760px;margin:auto;font-size:clamp(25px,4vw,34px);line-height:1.55}.story .heart{font-size:50px;color:var(--red);margin-bottom:18px}
+@media(max-width:600px){.save{margin-bottom:34px}.envelope{width:90vw}.seal{width:68px;height:68px}.seal::before{font-size:38px}.tap{font-size:10px}.section{padding:55px 18px}.photo{width:88vw}}
+</style>
+</head>
+<body>
+<section class="page" id="home">
+  <div class="hero-inner">
+    <h1 class="save">SAVE<span>THE</span>DATE</h1>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open wedding invitation">
+      <div class="env-back"></div><div class="left-fold"></div><div class="right-fold"></div><div class="bottom-fold"></div>
+      <div class="letter">Mohamed &amp; Menna</div>
+      <div class="flap"></div>
+      <div class="seal" aria-hidden="true"></div>
+    </div>
+    <div class="tap">Tap the seal</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="calendar">♧</div>
+    <div class="label">Our Wedding Day</div>
+    <h2 class="date">20 · 11 · 2026</h2>
+    <div class="time">We begin at <strong>8:00 PM</strong></div>
+    <div class="time">We celebrate until <strong>12:00 AM</strong></div>
+    <div class="label">The Venue</div>
+    <div class="venue">LAROSE HALL</div>
+    <div class="location">30.298574, 31.728064</div>
+    <a class="map" href="https://maps.google.com/?q=30.298574,31.728064" target="_blank" rel="noopener">Open Location</a>
+  </div>
+</section>
+
+<section class="section photo-section">
+  <div class="section-inner">
+    <div class="quote">“Two hearts, one beautiful forever.”</div>
+    <div class="quote2">“And so our new chapter begins…”</div>
+    <img class="photo" src="couple.jpg" alt="Mohamed and Menna">
+  </div>
+</section>
+
+<section class="section story">
+  <div class="section-inner">
+    <div class="heart">♡</div>
+    <p>We are beginning a new life together, a life filled with love, laughter, and countless beautiful memories.<br><br>Having you by our side on this special day would mean the world to us.<br><br>Our happiness will not be complete without you, and we would love to share this beautiful beginning with the people we love most.</p>
+  </div>
+</section>
+
+<script>
+const envelope=document.getElementById('envelope');
+function toggle(){envelope.classList.toggle('open'); if(envelope.classList.contains('open')) setTimeout(()=>document.querySelectorAll('.section')[0].scrollIntoView({behavior:'smooth'}),900)}
+envelope.addEventListener('click',toggle);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+</script>
+</body>
+</html>
